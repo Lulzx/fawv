@@ -1,0 +1,42 @@
+{
+  "name": "autocut",
+  "version": "0.1.0",
+  "description": "A video editing design system — shadcn/ui, but for hooks, captions, cuts, and pacing.",
+  "type": "module",
+  "bin": {
+    "autocut": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "build:video": "remotion render src/index.tsx Video out/video.mp4",
+    "preview": "remotion preview src/index.tsx",
+    "studio": "remotion studio src/index.tsx",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "video",
+    "editing",
+    "remotion",
+    "captions",
+    "design-system",
+    "autocut"
+  ],
+  "author": "Lulzx",
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "commander": "^12.0.0",
+    "fs-extra": "^11.2.0",
+    "js-yaml": "^4.1.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.4.0"
+  }
+}

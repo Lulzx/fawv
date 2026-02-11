@@ -1,0 +1,31 @@
+# AutoCut Brand Kit
+# This file defines your brand identity across all AutoCut blocks.
+# Every block reads from this file to ensure visual consistency.
+
+name: "My Channel"
+
+fonts:
+  heading: "Space Grotesk"
+  body: "Inter"
+  caption: "Space Grotesk"
+
+colors:
+  primary: "#FF4D00"
+  secondary: "#1A1A2E"
+  accent: "#00FFD1"
+  text: "#FFFFFF"
+  background: "#0A0A0A"
+
+# logo: "./assets/logo.svg"
+
+caption_style: "captions-bold"
+default_hook: "hook-shock"
+
+audio:
+  stinger: "./assets/stinger.wav"
+  transition_whoosh: "./assets/whoosh.wav"
+
+aspect_ratios:
+  - "16:9"   # YouTube
+  - "9:16"   # Shorts / Reels / TikTok
+  - "1:1"    # Instagram Feed

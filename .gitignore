@@ -1,0 +1,12 @@
+node_modules/
+dist/
+out/
+.cache/
+*.tsbuildinfo
+.env
+.env.local
+*.mp4
+*.webm
+*.wav
+*.mp3
+!src/templates/**

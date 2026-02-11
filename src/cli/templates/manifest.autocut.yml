@@ -1,0 +1,34 @@
+# AutoCut Media Manifest
+# Structured media queries that decouple editorial intent from asset management.
+# Blocks consume media through this manifest, not raw file paths.
+
+media:
+  voiceover:
+    source: "./audio/voiceover.wav"
+    transcript: "./audio/transcript.json"  # word-level timestamps
+
+  a_roll:
+    source: "./footage/talking-head.mp4"
+    key_moments: []
+      # - time: 12.4
+      #   label: "punchline"
+      # - time: 28.1
+      #   label: "proof_point"
+
+  b_roll:
+    bins: []
+      # - name: "product_shots"
+      #   clips:
+      #     - "./broll/product_01.mp4"
+      #     - "./broll/product_02.mp4"
+      # - name: "lifestyle"
+      #   clips:
+      #     - "./broll/lifestyle_01.mp4"
+      #     - "./broll/lifestyle_02.mp4"
+
+  # screen_recordings:
+  #   - source: "./screens/demo.mp4"
+  #     highlights:
+  #       - in: 5.2
+  #         out: 8.7
+  #         label: "feature_reveal"
